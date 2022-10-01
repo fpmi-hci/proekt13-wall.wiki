@@ -1,2 +1,2 @@
 Here you can find database scheme.
-![](https://drive.google.com/file/d/1_9GWzEO-xtPOw3K0a84FTeXrcrVciBxg/view?usp=sharing)
+![Databases](https://user-images.githubusercontent.com/78954615/193416285-ca19fbe8-7b22-4119-b0b0-54de2ea19be6.jpg)
