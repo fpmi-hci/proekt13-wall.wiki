@@ -1,1 +1,0 @@
-Here you can find files diagram of our application and it's description.
