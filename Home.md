@@ -13,7 +13,7 @@ This is:
 See also:   
 * [API](https://github.com/fpmi-hci/proekt13-wall/wiki/API)
 * [Database Scheme](https://github.com/fpmi-hci/proekt13-wall/wiki/Database-Scheme)
-* [Files Diagram](https://github.com/fpmi-hci/proekt13-wall/wiki/Files-Diagram)
+* [Component Diagram](https://github.com/fpmi-hci/proekt13-wall/wiki/Files-Diagram)
 * [Requirements](https://github.com/fpmi-hci/proekt13-wall/wiki/Requirements)
 * [Restrictions and requirements](https://github.com/fpmi-hci/proekt13-wall/wiki/Restrictions-and-requirements)   
 * [Presentation](https://github.com/fpmi-hci/proekt13-wall/wiki/Presentation)
